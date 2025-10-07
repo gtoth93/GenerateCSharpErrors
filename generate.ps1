@@ -1,1 +1,1 @@
-dotnet run -- --output CSharpErrorsAndWarnings.md --link --check-links
+dotnet run -- --output CSharpErrorsAndWarnings.md --ref main

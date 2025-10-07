@@ -196,7 +196,7 @@ static TextWriter GetOutputWriter(CommandLineOptions options)
 
 static void WriteMarkdownTable(IEnumerable<ErrorCode> errorCodes, TextWriter writer)
 {
-    writer.WriteLine("# All C# errors and warnings");
+    writer.WriteLine("# Generated with [GenerateCSharpErrors](https://github.com/thomaslevesque/GenerateCSharpErrors) by [Thomas Levesque](https://github.com/thomaslevesque)");
 
     writer.WriteLine();
     writer.WriteLine("*Parsed from the [Roslyn source code](https://github.com/dotnet/roslyn) using Roslyn.*");
